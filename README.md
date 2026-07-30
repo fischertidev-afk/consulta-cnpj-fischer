@@ -91,46 +91,6 @@ https://fischerti.github.io/controle-tempo-fischer/
 8. Utilize o dashboard para analisar os tempos acumulados.
 9. Exporte os dados em CSV quando necessário.
 
-## Como Publicar no GitHub Pages
-
-1. Criar um repositório no GitHub.
-2. Adicionar o arquivo principal com o nome:
-
-```text
-index.html
-```
-
-3. Adicionar o arquivo de documentação:
-
-```text
-README.md
-```
-
-4. Acessar:
-
-```text
-Settings > Pages
-```
-
-5. Em **Build and deployment**, selecionar:
-
-```text
-Source: Deploy from a branch
-Branch: main
-Folder: / (root)
-```
-
-6. Salvar e aguardar a publicação.
-
-## Como Atualizar o Sistema
-
-Para atualizar a página publicada:
-
-1. Acesse o repositório no GitHub.
-2. Substitua o arquivo `index.html` pela nova versão.
-3. Faça o commit da alteração.
-4. Aguarde o GitHub Pages republicar o site automaticamente.
-
 ## Armazenamento dos Dados
 
 Nesta versão, os registros são armazenados no `localStorage` do navegador.
