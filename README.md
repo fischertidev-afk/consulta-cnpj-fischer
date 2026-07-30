@@ -69,7 +69,7 @@ Arquivo de apresentação e documentação inicial do projeto.
 O sistema pode ser acessado pelo GitHub Pages:
 
 ```text
-https://fischertidev-afk.github.io/consulta-cnpj-fischer/
+https://fischerti.github.io/consulta-cnpj-fischer/
 ```
 
 ---
